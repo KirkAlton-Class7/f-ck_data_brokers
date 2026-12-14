@@ -1,0 +1,16 @@
+revision: b50538de2e7dd24bad2b3f2d2e124794ef4e9dbf
+total: 15
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .yml
+    count: 5
+    kind: YAML
+  - extension: .py
+    count: 2
+    kind: Python
+  - extension: .md
+    count: 1
+    kind: Markdown
+reproduce: git ls-tree -r --name-only <revision>
