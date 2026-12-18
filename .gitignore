@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 update.txt
 message.txt
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
